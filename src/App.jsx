@@ -3,9 +3,8 @@ import { Routes, Route } from "react-router-dom";
 import Header from "./components/Layouts/Header/Header";
 import Footer from "./components/Layouts/Footer/Footer";
 
-import Hero from "./components/Hero/Hero";
 import Home from "./components/Home/Home";
-import AboutUs from "./components/About-us/AboutUs";
+import About from "./components/About-us/AboutUs";
 import Pricing from "./components/Pricing/Pricing";
 import Work from "./components/Work/Work";
 import Blog from "./components/Blog/Blog";
@@ -16,10 +15,9 @@ const App = () => {
     <>
       <Header />
       <div className="min-h-screen">
-        <Routes>
-          <Route path="/" element={<Hero />} />
-          <Route path="/home" element={<Home />} />
-          <Route path="/about-us" element={<AboutUs />} />
+        <Routes>          
+          <Route path="/" element={<Home />} />
+          <Route path="/about-us" element={<About />} />
           <Route path="/pricing" element={<Pricing />} />
           <Route path="/work" element={<Work />} />
           <Route path="/blog" element={<Blog />} />

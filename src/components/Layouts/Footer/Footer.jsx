@@ -4,7 +4,7 @@ import logos from "../../../assets/logoss.svg"
 
 const Footer = () => {
   return (
-      <footer className=' mt-[100px] bg-[#1C1E53]'>
+      <footer className='bg-[#1C1E53]'>
           <div className="container">
               <div className='py-[90px] flex gap-[100px]'>
                   
